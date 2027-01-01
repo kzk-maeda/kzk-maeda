@@ -1,25 +1,23 @@
 ![Kazuki Maeda — Engineering × Education](./assets/header.svg)
 
-atama plus で VPoE を務める **前田和樹** です。<br>
-SRE・データエンジニアを経て、AI 教材「atama＋」の開発と組織づくりを担っています。
+I'm Kazuki, an engineer based in Japan. I lead teams building AI tools for education.<br>
+My background is in site reliability and data engineering.
 
-## 式と式のあいだの「わからない」
+## Writing & talks
 
-数学の解説を読んでも、どうして次の行でこの式になるのかわからない。<br>
-チームでつくった「AIステップ解説」では、生徒がつまずいたところを AI がさらに細かく説明します。
+I write and speak in Japanese about building software, running systems on AWS, and leading teams.
 
-[学習体験の設計](https://speakerdeck.com/kzkmaeda/da-ewochu-su-yori-wakaru-wotukuru) · [Amazon Bedrock での実装](https://speakerdeck.com/kzkmaeda/amazon-bedrockdeshi-xian-suru-xin-tanaxue-xi-ti-yan)
+<p align="center">
+  <a href="https://note.com/kzk_maeda"><img src="./assets/activity/note.svg" alt="Essays on note" width="240"></a>
+  <a href="https://zenn.dev/kzk_maeda"><img src="./assets/activity/zenn.svg" alt="Technical articles on Zenn" width="240"></a>
+  <a href="https://speakerdeck.com/kzkmaeda"><img src="./assets/activity/speaker-deck.svg" alt="Slides on Speaker Deck" width="240"></a>
+</p>
 
-## 個人開発
+## Projects
 
-- [**ec2conn**](https://github.com/kzk-maeda/ec2conn) `Go`　EC2 インスタンスを一覧から選び、Session Manager で接続する CLI
-- [**mcp-guardrail**](https://github.com/kzk-maeda/mcp-guardrail) `TypeScript`　AI に許可するコマンドとファイルパスを設定する MCP サーバー
-
-## 技術と組織の話
-
-- [AI開発と技術負債と認知](https://note.com/kzk_maeda/n/n10257905778a) · note
-- [プロダクトが増えるほど積み上がる所有コストをどう扱うか](https://speakerdeck.com/kzkmaeda/engineering-the-cost-of-ownership) · Speaker Deck
+- [**ec2conn**](https://github.com/kzk-maeda/ec2conn) `Go` — Pick an EC2 instance in your terminal and connect through AWS Session Manager.
+- [**mcp-guardrail**](https://github.com/kzk-maeda/mcp-guardrail) `TypeScript` — Set which commands and file paths an AI assistant can use over MCP.
 
 ---
 
-[note](https://note.com/kzk_maeda) · [Speaker Deck](https://speakerdeck.com/kzkmaeda) · [X](https://x.com/kzk_maeda) · [LinkedIn](https://www.linkedin.com/in/kzk-maeda/) · [YOUTRUST](https://youtrust.jp/users/kzk_maeda)
+[X](https://x.com/kzk_maeda) · [LinkedIn](https://www.linkedin.com/in/kzk-maeda/) · [YOUTRUST](https://youtrust.jp/users/kzk_maeda)

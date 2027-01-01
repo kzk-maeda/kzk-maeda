@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="268" height="146" viewBox="-4 -3 268 146" role="img" aria-labelledby="title">
+  <title id="title">note · Latest post 30 Dec 2026 · Monthly activity from Feb 2026 to Jan 2027</title>
+  <rect width="260" height="140" rx="11" fill="#102640"/>
+  <g font-family="Helvetica Neue, Arial, sans-serif">
+    <text x="18" y="32" font-size="20" font-weight="700" fill="#65e1c5">note</text>
+    <path d="M229 30l11-11m-11 0h11v11" stroke="#65e1c5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <text x="18" y="54" font-size="14" fill="#f1f6ff">Latest post · 30 Dec 2026</text>
+    <rect x="18" y="90" width="15" height="14" rx="2" fill="#65e1c5"><title>Feb 2026 · 2</title></rect>
+    <text x="25.5" y="86" fill="#65e1c5" font-size="12" text-anchor="middle">2</text>
+    <rect x="37" y="101" width="15" height="3" rx="2" fill="#35506c"><title>Mar 2026 · 0</title></rect>
+    <rect x="56" y="97" width="15" height="7" rx="2" fill="#65e1c5"><title>Apr 2026 · 1</title></rect>
+    <text x="63.5" y="93" fill="#65e1c5" font-size="12" text-anchor="middle">1</text>
+    <rect x="75" y="101" width="15" height="3" rx="2" fill="#35506c"><title>May 2026 · 0</title></rect>
+    <rect x="94" y="101" width="15" height="3" rx="2" fill="#35506c"><title>Jun 2026 · 0</title></rect>
+    <rect x="113" y="97" width="15" height="7" rx="2" fill="#65e1c5"><title>Jul 2026 · 1</title></rect>
+    <text x="120.5" y="93" fill="#65e1c5" font-size="12" text-anchor="middle">1</text>
+    <rect x="132" y="90" width="15" height="14" rx="2" fill="#65e1c5"><title>Aug 2026 · 2</title></rect>
+    <text x="139.5" y="86" fill="#65e1c5" font-size="12" text-anchor="middle">2</text>
+    <rect x="151" y="101" width="15" height="3" rx="2" fill="#35506c"><title>Sep 2026 · 0</title></rect>
+    <rect x="170" y="101" width="15" height="3" rx="2" fill="#35506c"><title>Oct 2026 · 0</title></rect>
+    <rect x="189" y="101" width="15" height="3" rx="2" fill="#35506c"><title>Nov 2026 · 0</title></rect>
+    <rect x="208" y="97" width="15" height="7" rx="2" fill="#65e1c5"><title>Dec 2026 · 1</title></rect>
+    <text x="215.5" y="93" fill="#65e1c5" font-size="12" text-anchor="middle">1</text>
+    <rect x="227" y="101" width="15" height="3" rx="2" fill="#35506c"><title>Jan 2027 · 0</title></rect>
+    <g font-size="12" fill="#b5c9dc">
+      <text x="18" y="125">Feb 2026</text>
+      <text x="242" y="125" text-anchor="end">Jan 2027</text>
+    </g>
+  </g>
+</svg>
