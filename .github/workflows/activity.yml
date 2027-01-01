@@ -1,0 +1,29 @@
+name: Refresh publishing activity
+
+on:
+  schedule:
+    - cron: "27 21 * * *" # 06:27 JST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    if: github.repository == 'kzk-maeda/kzk-maeda' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Generate cards from public RSS feeds
+        run: python3 scripts/update_activity.py
+      - name: Commit changed cards
+        run: |
+          git add -- assets/activity/*.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh publishing activity"
+          git push
